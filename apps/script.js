@@ -16,7 +16,7 @@ var toastEl=$('#toast'),tt;function toast(m){toastEl.textContent=m;toastEl.class
 /* ---- theme ---- */
 var mq=matchMedia('(prefers-color-scheme: dark)');
 function getT(){try{return localStorage.getItem('theme')||''}catch(e){return ''}}
-function applyTheme(){var t=getT(),dk=t?t==='dark':mq.matches;root.dataset.theme=dk?'dark':'light';$('#tc').content=dk?'#0a0c14':'#f3f4f6';}
+function applyTheme(){var t=getT(),dk=t?t==='dark':mq.matches;root.dataset.theme=dk?'dark':'light';$('#tc').content=dk?'#0d121a':'#eef2f7';}
 mq.addEventListener&&mq.addEventListener('change',applyTheme);applyTheme();
 $('#tg').onclick=function(){var n=getT()?'':(mq.matches?'light':'dark');try{localStorage.setItem('theme',n)}catch(e){}applyTheme();toast(n===''?'אויטאמאטיש (ווי דער טעלעפאן)':n==='dark'?'טונקל':'ליכטיק');};
 
