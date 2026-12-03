@@ -7,8 +7,8 @@
  "display": "standalone",
  "dir": "rtl",
  "lang": "yi",
- "background_color": "#f0f1f4",
- "theme_color": "#f0f1f4",
+ "background_color": "#eef2f7",
+ "theme_color": "#eef2f7",
  "icons": [
   {
    "src": "./icon-192.png?v=5",
